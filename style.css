@@ -1,0 +1,256 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+*{
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    
+}
+
+.Navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:#06002c;
+    color: white;
+    padding: 20px;
+}
+
+.menu{
+    display: flex;
+    gap: 50px;
+    list-style-type: none;
+
+}
+
+.rajesh{
+    color: rgb(79, 248, 90);
+    font-size: 30px;
+}
+
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-sec{
+    background-color: #06002c;
+    color: white;
+    padding: 50px;
+}
+
+.hero-title{
+    font-size: 80px;
+
+}
+
+.hero-title span{
+    color: yellow;
+}
+
+.hero-para{
+    font-size: 40px;
+}
+
+.hero-para span{
+    color: yellow;
+}
+
+.hero-btn{
+    background-color: yellow;
+    height: 50px;
+    width: 200px;
+    font-size: 20px;
+    margin-top: 50px;
+    border-radius: 30px;
+    border: none;
+    
+}
+
+.hero-img{
+    border-radius: 50%;
+    border: 5px solid #75F94C;
+    width: 450px;
+    height: 450px;
+
+}
+
+.hero-icons{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    font-size: 25px;
+    padding-top: 80px;
+}
+.liku{
+    display: flex;
+    background-color: white;
+    color: #1D154A;
+    justify-content: space-between;
+    align-items: center;
+    gap:50px;
+    padding: 50px;
+}
+
+.liku-img{
+    border-radius: 50%;
+    border: 5px solid #75F94C;
+    width: 300px;
+    height: 300px;
+    
+}
+
+.liku2{
+    font-weight: 700;
+    font-size: 50px;
+}
+
+.liku-para{
+    font-size: 20px;
+    padding-top: 10px;
+    text-align: justify;
+}
+
+.liku-para span{
+    color: red;
+    font-weight: 700;
+}
+
+.sec-h{
+    background-color: #06002c;
+    color: white;
+    padding: 50px;
+
+}
+
+.sec-div{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 20px;
+    
+}
+
+.img-1{
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 5px solid #75F94C;
+    
+}
+
+.img-2{
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 5px solid #75F94C;
+}
+
+.img-3{
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 5px solid #75F94C;
+}
+
+.skill-h{
+    color: #75F94C;
+    font-size: 30px;
+
+}
+
+.skill-title{
+    width: 3%;
+}
+
+.color-img-1{
+    color: #FFC830;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    font-size: 25px;
+}
+
+.color-img-2{
+    color: #FFC830;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    font-size: 25px;
+}
+
+.color-img-3{
+    color: #FFC830;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    font-size: 25px;
+}
+
+.edu{
+    color: #06002c;
+    padding-bottom: 20px;
+}
+
+.exp{
+    padding: 50px;
+}
+
+.edu-1{
+    padding-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+
+.edu-2{
+    padding-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.edu-3{
+    padding-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.con{
+    background-color:#06002C;
+    padding-left: 50px;
+    padding-bottom: 80px;
+    padding-top: 20px;
+}
+
+.me{
+    font-size: 20px;
+    color: #75F94C;
+    padding-bottom: 20px;
+}
+
+.know-me{
+    color:white;
+}
+
+.right{
+    color: white;
+    margin-top: 70px;
+    text-align: center;
+    font-size: 20px;
+}
+
+.tele{
+    padding-bottom: 20px;
+}
+
+.fill{
+    padding-bottom: 20px;
+
+}
+
+.asia{
+    padding-bottom: 20px;
+
+}
+
+.location{
+    padding-bottom: 20px;
+
+}
